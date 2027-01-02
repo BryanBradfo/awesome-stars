@@ -94,7 +94,7 @@
 
 ## C# # 
 
-- [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 6
+- [equibles/Equibles](https://github.com/equibles/Equibles) - Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 6
 - [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter) - Saves Discord chat logs to a file
 - [microsoft/MapsSDK-Unity](https://github.com/microsoft/MapsSDK-Unity) - This repository contains samples, documentation, and supporting scripts for Maps SDK, a Microsoft Garage project.
 - [allenai/ai2thor](https://github.com/allenai/ai2thor) - An open-source platform for Visual AI.
@@ -126,7 +126,6 @@
 - [HybridRobotics/motion_tracking_controller](https://github.com/HybridRobotics/motion_tracking_controller) - 
 - [kyutai-labs/flash-attn3-jax](https://github.com/kyutai-labs/flash-attn3-jax) - JAX bindings for the FlashAttention 3 kernels
 - [Snapchat/Valdi](https://github.com/Snapchat/Valdi) - Valdi is a cross-platform UI framework that delivers native performance without sacrificing developer velocity.
-- [IMT-TAF-UE-H/BE-Beasties](https://github.com/IMT-TAF-UE-H/BE-Beasties) - 
 - [ml-explore/mlx](https://github.com/ml-explore/mlx) - MLX: An array framework for Apple silicon
 - [gpustack/llama-box](https://github.com/gpustack/llama-box) - LM inference server implementation based on *.cpp.
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) - OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
